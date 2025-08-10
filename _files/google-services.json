@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "583893065099",
+    "project_id": "employ-richwork",
+    "storage_bucket": "employ-richwork.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583893065099:android:ecd74d87cc388b364f238e",
+        "android_client_info": {
+          "package_name": "app.employee.richwork.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJNp_xSuCbgvWIepBMLsnGT7XcQsVxuuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
